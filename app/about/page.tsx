@@ -61,10 +61,9 @@ export default function AboutPage() {
             Since graduating, I have worked on trajectory-based post-training, controlled evaluation of multi-agent healthcare workflows, and runtimes for verifiable tool use. My dissertation provides prior experience in molecular machine learning and evaluation under distribution shift.
           </p>
           <div className="inline-links">
-            <a href="/assets/pdf/Qi_Zhang_CV.pdf" target="_blank" rel="noopener noreferrer">Curriculum vitae <span aria-hidden="true">↗</span></a>
             <a href="https://github.com/QiRebecca" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
             <a href="/publications/">Publications</a>
-            <a href="mailto:qi.zhang.agi@gmail.com">Email</a>
+            <a href="mailto:qi.zhang.agi@gmail.com">qi.zhang.agi@gmail.com</a>
           </div>
         </div>
       </section>

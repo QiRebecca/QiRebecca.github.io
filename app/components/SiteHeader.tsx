@@ -21,13 +21,8 @@ export function SiteHeader() {
               </li>
             ))}
             <li>
-              <a
-                href="/assets/pdf/Qi_Zhang_CV.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open Qi Zhang's curriculum vitae as a PDF in a new tab"
-              >
-                CV <span className="external-mark" aria-hidden="true">↗</span>
+              <a href="mailto:qi.zhang.agi@gmail.com" aria-label="Email Qi Zhang at qi.zhang.agi@gmail.com">
+                Email
               </a>
             </li>
           </ul>
@@ -42,13 +37,7 @@ export function SiteHeader() {
                 </li>
               ))}
               <li>
-                <a
-                  href="/assets/pdf/Qi_Zhang_CV.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  CV <span aria-hidden="true">↗</span>
-                </a>
+                <a href="mailto:qi.zhang.agi@gmail.com">qi.zhang.agi@gmail.com</a>
               </li>
             </ul>
           </nav>

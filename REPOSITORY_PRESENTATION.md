@@ -11,7 +11,7 @@ This report is based on the 18 public repositories visible under `QiRebecca` on 
 | 3 | `deepevolve` | TraceEvolve Training and Evaluation | Pin only after the tracked environment file and generated caches are audited, the relationship to the manuscript is made explicit, and the README is rewritten in English. |
 | 4 | `boids-evolution` | Boids Agents for Collaborative Tool-Building | Pin after adding the accepted-paper README, authorship, provenance, citation, clean reproduction path, and a short description consistent with the paper title. |
 | 5 | `codedemo` | Evolutionary Agent Optimisation Demo | A compact runnable demonstration of trace generation and evaluation. Rename and connect it explicitly to the research programme before pinning. |
-| 6 | `QiRebecca.github.io` | Qi Zhang Academic Website | Pin after this website repository is created and deployed. It becomes the stable map of publications, projects, code, and the CV. |
+| 6 | `QiRebecca.github.io` | Qi Zhang Academic Website | Pin after this website repository is created and deployed. It becomes the stable map of publications, projects, and code. |
 
 The first two can be pinned with only small metadata edits. The next three need presentation or security cleanup first. The website should occupy one pin once deployed.
 

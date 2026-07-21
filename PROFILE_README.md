@@ -27,7 +27,5 @@ I am an Oxford-trained researcher working on foundation-model agents, adaptive m
 ## Links
 
 - [Personal website](https://qirebecca.github.io)
-- [Curriculum vitae](https://qirebecca.github.io/assets/pdf/Qi_Zhang_CV.pdf)
 - [Public repositories](https://github.com/QiRebecca?tab=repositories)
-- [Email](mailto:qi.zhang.agi@gmail.com)
-
+- [qi.zhang.agi@gmail.com](mailto:qi.zhang.agi@gmail.com)

@@ -43,7 +43,7 @@ Run the full build and static checks:
 npm test
 ```
 
-The checks confirm that every route and the CV were exported, publication statuses remain separate, required research language is present, template copy is absent, visible prose contains no ampersands, and new-tab links include safe relationship attributes.
+The checks confirm that every route was exported without a public CV, publication statuses remain separate, required research language is present, template copy is absent, visible prose contains no ampersands, and new-tab links include safe relationship attributes.
 
 Run lint separately:
 
@@ -60,7 +60,6 @@ app/
   data.ts                  Research themes, projects, publications, and news
   globals.css              Complete responsive visual system
 public/
-  assets/pdf/              Public CV
   images/projects/         Verified research figures cropped from source documents
 .github/workflows/         GitHub Pages build and deployment
 tests/                     Static-output validation
@@ -126,20 +125,6 @@ To add one later:
 
 Do not use an artificial portrait or silhouette as though it were a real photograph.
 
-## Updating the CV
-
-Replace:
-
-```text
-public/assets/pdf/Qi_Zhang_CV.pdf
-```
-
-Keep the filename unchanged so all navigation, profile, and metadata links continue to work. Review the PDF for phone numbers or other information before public deployment. Then run:
-
-```bash
-npm test
-```
-
 ## GitHub Pages deployment
 
 The workflow at [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) builds and deploys the static export when `main` is updated. It can also be run manually.
@@ -172,10 +157,6 @@ Confirm that `trailingSlash: true` remains in `next.config.ts` and that the work
 ### Styling or images are missing
 
 Use root-relative public paths such as `/images/projects/effectguard.webp`. Do not add a project-site base path to this user-site configuration.
-
-### The PDF link is broken
-
-Confirm the exact case-sensitive path `public/assets/pdf/Qi_Zhang_CV.pdf`, rebuild, and check for `dist/client/assets/pdf/Qi_Zhang_CV.pdf`.
 
 ### GitHub Pages displays Jekyll processing errors
 

@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { access, readFile, readdir, stat } from "node:fs/promises";
+import { access, readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
@@ -47,7 +47,7 @@ async function allHtmlFiles(directory) {
   return nested.flat();
 }
 
-test("exports every public route and the current CV", async () => {
+test("exports every public route without publishing the CV", async () => {
   const routes = ["", "about", "research", "publications", "projects"];
   for (const route of routes) {
     await access(path.join(output, route, "index.html"));
@@ -56,11 +56,14 @@ test("exports every public route and the current CV", async () => {
     await access(path.join(output, "projects", slug, "index.html"));
   }
 
-  const cv = await stat(path.join(output, "assets", "pdf", "Qi_Zhang_CV.pdf"));
-  assert.ok(cv.size > 30_000, "CV PDF should be present and non-empty");
+  await assert.rejects(access(path.join(output, "assets", "pdf", "Qi_Zhang_CV.pdf")));
   await access(path.join(output, "robots.txt"));
   await access(path.join(output, "sitemap.xml"));
   await access(path.join(output, ".nojekyll"));
+
+  const htmlFiles = await allHtmlFiles(output);
+  const pages = await Promise.all(htmlFiles.map((file) => readFile(file, "utf8")));
+  assert.doesNotMatch(pages.join("\n"), /Qi_Zhang_CV\.pdf|Curriculum vitae/i);
 });
 
 test("homepage communicates the research identity and contains no template content", async () => {

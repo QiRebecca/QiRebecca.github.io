@@ -16,7 +16,7 @@ export default function PublicationsPage() {
       <PageHeader
         eyebrow="Publications"
         title="Research outputs by review status."
-        introduction="Accepted workshop papers, manuscripts under review, and work in preparation are listed separately. Statuses follow the latest verified CV and manuscript files."
+        introduction="Accepted workshop papers, manuscripts under review, and work in preparation are listed separately. Statuses follow verified publication and manuscript metadata."
       />
       <div className="container publication-sections">
         <section aria-labelledby="accepted-title">

@@ -29,12 +29,15 @@ export default function Home() {
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="/research/">Explore research</a>
-            <a className="button" href="mailto:qi.zhang.agi@gmail.com">Email</a>
+            <a
+              className="button"
+              href="mailto:qi.zhang.agi@gmail.com"
+              aria-label="Email Qi Zhang at qi.zhang.agi@gmail.com"
+            >
+              Email
+            </a>
             <a className="button" href="https://github.com/QiRebecca" target="_blank" rel="noopener noreferrer">
               GitHub <span aria-hidden="true">↗</span>
-            </a>
-            <a className="button" href="/assets/pdf/Qi_Zhang_CV.pdf" target="_blank" rel="noopener noreferrer">
-              CV <span aria-hidden="true">↗</span>
             </a>
           </div>
         </div>

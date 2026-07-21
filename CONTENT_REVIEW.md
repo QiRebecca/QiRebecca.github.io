@@ -46,8 +46,7 @@ The site uses restrained typographic project cards where no verified figure is a
 
 ## CV privacy review
 
-- The linked CV is the latest academic version found and includes a phone number. The HTML pages do not display the number. Confirm that the phone number is intended for a permanently public GitHub Pages PDF before deployment.
-- The site displays the CV update period as July 2026 in documentation but does not expose local file metadata.
+- The CV is used only as an editorial verification source. It is not linked or included in the public website export.
 
 ## Repository presentation follow-up
 
@@ -59,4 +58,3 @@ The site uses restrained typographic project cards where no verified figure is a
 - `QiZhangReport` appears to reproduce a different ICLR 2025 project and should remain unpinned unless Qi Zhang's contribution and repository purpose are clarified.
 
 See `REPOSITORY_PRESENTATION.md` for the full pinning and cleanup recommendation.
-
